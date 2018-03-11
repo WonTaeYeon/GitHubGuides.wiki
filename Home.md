@@ -12,7 +12,7 @@ Github의 활용
 
 
 ![Godhub](https://cdn.pixabay.com/photo/2014/07/15/23/36/github-394322_960_720.png)
-(Gobhub)
+(Godhub)
 
 - 버전을 자동으로 관리 및 백업이 용이 
 - 코멘트를 남김으로서 개발했던 기억을 남겨둘 수 있음
@@ -23,6 +23,7 @@ Github의 활용
 git이 기존의 SVN과 다른점 
 
 ![](https://qph.ec.quoracdn.net/main-qimg-249a4d9114b34ab5ee70b397a5d97765.webp)
+
 ( 왼쪽 : SVN       오른쪽 : Git )
 
 1. SVN은 중장집중식 git은 분산식 
