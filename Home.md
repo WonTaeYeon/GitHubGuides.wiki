@@ -41,3 +41,8 @@ git
 - 오프라인 작업이 가능 (SVN은 온라인 연결이 필수)
 - 커밋과 푸시를 통한 부분 버전 업데이트 및 수정 가능
 
+Shazam의 브랜치 사용 전략으로 보는 git 활용법
+
+![](https://drive.google.com/open?id=1_OHXXpKTOi_drWNVtOq_KgDNx_u9J90V)
+
+Shazam의 전략 : 항상 마스터에 푸시하고 배포를 위해 잠깐 중지하려면 브랜치를 사용한다.
